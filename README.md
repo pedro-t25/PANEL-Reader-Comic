@@ -2,6 +2,8 @@
 
 A comic reader for Android: free, ad-free and easy to use.
 
+[![Get it on Orion Store](https://raw.githubusercontent.com/RookieEnough/Orion-Store/main/assets/orion-badge.png)](https://rookieenough.github.io/Orion-Data/app/?id=panel-reader-comic)
+
 ## Why this app?
 
 I created it to offer a free, ad-free alternative with a simple experience and features that other readers don't have.
@@ -20,15 +22,17 @@ I created it to offer a free, ad-free alternative with a simple experience and f
 ## 📱 Screenshots
 
 <p align="center">
-  <img src="pp.jpeg" alt="Panel in night mode" width="250">
-  <img src="p.jpeg" alt="Panel in day mode" width="250">
+  <img src="panelq.jpeg" alt="Panel screenshot 1" width="250">
+  <img src="panelqq.jpeg" alt="Panel screenshot 2" width="250">
+  <img src="panelqqq.jpeg" alt="Panel screenshot 3" width="250">
+  <img src="panelqqqq.jpeg" alt="Panel screenshot 4" width="250">
 </p>
 
 ## 📥 Installation
 
 **Platform:** Android
 
-1. Download the app from GitHub (link coming soon).
+1. Download the app from [Orion Store](https://rookieenough.github.io/Orion-Data/app/?id=panel-reader-comic).
 2. Install it on your device.
 3. Open a PDF, CBR or CBZ file and start reading.
 
